@@ -1,10 +1,25 @@
 
 {
+  "id": "/abdo-came/",
   "name": "لعبة الثعبان",
   "short_name": "الثعبان",
+  "description": "لعبة الثعبان الكلاسيكية، اجمع الطعام وزد نقاطك وتحدى نفسك.",
   "start_url": "/abdo-came/",
+  "scope": "/abdo-came/",
   "display": "standalone",
   "background_color": "#101820",
   "theme_color": "#101820",
-  "orientation": "portrait"
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/abdo-came/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/abdo-came/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
