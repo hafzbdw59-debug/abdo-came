@@ -1,0 +1,10 @@
+
+{
+  "name": "لعبة الثعبان",
+  "short_name": "الثعبان",
+  "start_url": "/abdo-came/",
+  "display": "standalone",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "orientation": "portrait"
+}
